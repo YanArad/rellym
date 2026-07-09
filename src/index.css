@@ -1,0 +1,26 @@
+:root,
+[data-theme="light"] {
+  --bg-color: #ffffff;
+  --text-color: #1a1a1a;
+  --header-bg: #f8f9fa;
+  --border-color: #dee2e6;
+  --hover-bg: #e9ecef;
+  --focus-color: #0d6efd;
+}
+
+[data-theme="dark"] {
+  --bg-color: #1a1a2e;
+  --text-color: #e0e0e0;
+  --header-bg: #16213e;
+  --border-color: #2a2a4a;
+  --hover-bg: #2a2a4a;
+  --focus-color: #4dabf7;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
